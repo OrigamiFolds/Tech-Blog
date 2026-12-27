@@ -1,5 +1,6 @@
 title: Origami Folds 
-description: > Welcome to my Mdu Sibsi's personal tech blog - Origami folds. Here you'll an archive of some of my writing, including tech tutorials, reviews and musings. # this means to ignore newlines until "baseurl:"  
+description: Welcome to my Mdu Sibsi's personal tech blog - Origami folds. 
+  > Here you'll an archive of some of my writing, including tech tutorials, reviews and musings. # this means to ignore newlines until "baseurl:"  
 permalink: ':title/'
 baseurl: '/Tech-Blog' # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
