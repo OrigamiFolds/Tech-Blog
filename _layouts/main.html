@@ -35,8 +35,22 @@ layout: default
           <li class="github"><a href="http://github.com/" target="_blank"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
         {% endif %}      
         {% if site.social-email %}
-          <li class="email"><a href="mailto:{{site.social-email}}"><i class="fa-brands fa-envelope"></i></a></li>        
+          <li class="email"><a href="mailto:{{site.social-email}}"><i class="fas fa-envelope" aria-hidden="true"></i></a></li>        
         {% endif %}
+        {% if site.social-buzzerfan %}
+          <li class="buzzerfan"><a href="{{site.social-buzzerfan}}"><i class="fas fa-bolt" aria-hidden="true"></i></a></li>        
+        {% endif %}
+        {% if site.social-phone %}
+          <li><a><i class="fas fa-phone" aria-hidden="true"></i>{{site.social-phone}}</a></li>        
+        {% endif %}
+        {% if site.social-whatsapp %}
+          <li><a><i class="fab fa-whatsapp" aria-hidden="true">{{site.social-whatsapp}}</i></a></li>        
+        {% endif %}
+        {% if site.social-goodreads %}
+          <li><a><i class="fab fa-goodreads" aria-hidden="true">{{site.social-goodreads}}</i></a></li>        
+        {% endif %}
+
+
       </ul>
     </section> <!-- End Section Contact -->
     <div class="copyright">
