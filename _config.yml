@@ -10,7 +10,7 @@ site-twitter: #if your site has a twitter account, enter it here
 author: Mdu Sibisi # add your name
 author-img: Logo.png # add your photo
 about-author: Welcome to The Origami Folds tech blog. # add description
-social-mastodon: @mdu_sibisi
+social-mastodon: '@mdu_sibisi'
 social-twitter: Old_Recluse # add your Twitter handle
 social-facebook: mduduzi.sibisi.142 # add your Facebook handle
 social-github: OrigamiFolds # add your Github handle
